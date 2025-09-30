@@ -1,11 +1,12 @@
 import React from 'react'
+import TopNavBar from './components/TopAppBar/TopNavBar'
+import Header from './components/Header/Header'
 
 const App = () => {
   return (
     <div>
-      <h1 className="text-3xl font-bold underline">
-        Hello world!
-      </h1>
+      <TopNavBar />
+      <Header />
     </div>
   )
 }
